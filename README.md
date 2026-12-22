@@ -1,20 +1,20 @@
 # AI-Based Student Performance Analyzer
 
-A beginner-friendly learning project that:
-- predicts estimated student marks using Scikit-learn Linear Regression;
-- loads and processes data with Pandas;
-- provides a simple interface using Streamlit;
-- optionally uses an LLM API to explain the prediction in plain language.
+A beginner-friendly machine learning project that:
+
+- Predicts estimated student marks using Scikit-learn Linear Regression.
+- Loads and processes data using Pandas.
+- Provides a simple user interface using Streamlit.
+- Optionally uses an LLM API to explain predictions in plain language.
 
 ## Important
-The included CSV is synthetic sample data created for practice. Predictions are
-illustrative only and should not be used for real academic decisions. Model quality
-depends on the data; this sample is not a validated educational model.
+
+The included CSV is synthetic sample data created for practice. Predictions are illustrative only and should not be used for real academic decisions.
 
 ## Setup (Windows)
 
 1. Install Python 3.10 or newer.
-2. Open Command Prompt or VS Code terminal inside this project folder.
+2. Open the terminal inside the project folder.
 3. Create and activate a virtual environment:
 
    ```bash
@@ -22,7 +22,7 @@ depends on the data; this sample is not a validated educational model.
    venv\Scripts\activate
    ```
 
-4. Install packages:
+4. Install dependencies:
 
    ```bash
    pip install -r requirements.txt
@@ -34,26 +34,34 @@ depends on the data; this sample is not a validated educational model.
    python train_model.py
    ```
 
-6. Start the app:
+6. Start the application:
 
    ```bash
    streamlit run app.py
    ```
 
-## Optional: enable AI-generated explanations
+## Optional: AI-generated explanations
 
 1. Copy `.env.example` and rename the copy to `.env`.
-2. Add your own API key after `OPENAI_API_KEY=`.
-3. Restart the Streamlit app.
+2. Add your API key after `OPENAI_API_KEY=`.
+3. Restart the Streamlit application.
 
-Keep `.env` private. Never upload API keys to GitHub or share them in screenshots.
-The app still works without an API key; it will show a basic explanation instead.
+Keep `.env` private. Never upload API keys to GitHub.
 
-## Project flow
+The application also works without an API key.
 
-Student inputs -> trained Linear Regression model -> estimated marks -> optional LLM explanation.
+## Project Flow
 
-## Resume note
+Student Inputs → Trained Linear Regression Model → Estimated Marks → Optional AI Explanation
 
-Add this project to your resume only after you have run it, understood the code,
-and tested it yourself. Be transparent that the sample dataset is synthetic.
+## Technologies Used
+
+- Python
+- Pandas
+- Scikit-learn
+- Streamlit
+- OpenAI API (Optional)
+
+## Resume Note
+
+Use this project in your resume after running, understanding, and testing the code. Mention that the sample dataset is synthetic.
